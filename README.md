@@ -4,7 +4,7 @@
 
 Marketing Technologist moving towards SRE with a interest in crypto, AI, ML!
 
-- 🛠️ Currently learning and building in **Site Reliability Engineering** and **Web3**
+- 🛠️ Currently learning and building in **Cloud Engineering** and **Web3**
 - 🔗 Focused on keeping systems reliable, scalable, and secure in a decentralized world
 - 🌱 Constantly optimizing my learning pipeline (yes, sometimes stuck in Tutorial Hell)
 - 🤝 Looking to collaborate on **SRE, Web3, Crypto, and Machine Learning** projects
