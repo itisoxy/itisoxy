@@ -2,7 +2,7 @@
 
 # Hi, I’m Oxy 👋
 
-Marketing Technologist transitioning into AI Architecture, with a growing focus on GenAI, LLM systems, Cloud, and Web3.
+Marketing Technologist/ AI Trainer transitioning into AI Architecture, with a growing focus on GenAI, LLM systems, Cloud, and Web3.
 
 🛠️ Currently learning and building in AI systems, Cloud Engineering, and Web3  
 🧠 Focused on designing scalable, reliable, and secure AI-driven solutions  
